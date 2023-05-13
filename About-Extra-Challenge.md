@@ -2,7 +2,7 @@
 
 This challenge previews extra features as described below.
 
-* `What is the total health of Black Knight creature?`
+* `Generate a report of deaths grouped by death cause for each match.`
 * `What is the total damage taken by unknown origins?`
 
 These two features have been implemented but affected the different way of the output views. 
