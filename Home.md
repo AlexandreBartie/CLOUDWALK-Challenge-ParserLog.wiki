@@ -1,16 +1,16 @@
-This is project was created to solve a CLOUDWALK technical test.
-
 # Technical Challenge
+
+> This is project was created to solve a CLOUDWALK technical test.
 
 > The propose is to read the file, organize the information and format the data output according to the specifications of this challenge.
 
-Main Target
+**Main Target**
 
-* `Create a script that prints a report (grouped information) for each match and a player ranking`
+_* `Create a script that prints a report (grouped information) for each match and a player ranking`_
 
-Plus Feature
+**Plus Feature**
 
-* `Generate a report of deaths grouped by death cause for each match.`
+_* `Generate a report of deaths grouped by death cause for each match.`_
 
 # Tecnologies and Tools involved
 
