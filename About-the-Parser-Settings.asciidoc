@@ -29,15 +29,10 @@
 
 # Setting fileName
 
-> It is possible to define which file log will be opened and have its data extracted and organized.
+> It is possible to define which log FILE NAME will be opened and have its data extracted and organized.
 
-> It is possible to define which creatures will be shown in a separate report. This feature was included in the extra challenge.
-
-    public void Run(string fileName, string creatureRules)
+    public void Run(string fileName)
     {
-
-        // Set rules for spotlight creatures
-        parser.SetSpotlight(creatureRules);
 
         // Set file will be opened file will be opened
         if (parser.LoadFile(fileName))
@@ -54,8 +49,8 @@
 
     public StartApp()
     {
-        parser.show.PlayerStatistics = false;
-        parser.show.CreatureStatistics = false;
-        parser.show.LootedItems = false;
-        parser.show.CreatureSpotlight = true; // Extra Challenge
+        parser.show.KillDetails = true;
+        parser.show.ResumeGame = true;
+        parser.show.RankingKills = true;
+        parser.show.RankingCauses = true; // Extra Challenge
     }
