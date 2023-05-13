@@ -72,7 +72,7 @@ and different scenarios:
 
 and different scenarios:
 
-* Need to works in different sessions;
+* Need to works in different MATCHS;
 
 ![Screenshot (57)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/d318d7d3-cd67-4df4-a45b-155221c2f392)
 
