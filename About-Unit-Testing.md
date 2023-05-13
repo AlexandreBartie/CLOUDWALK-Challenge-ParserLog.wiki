@@ -18,55 +18,61 @@ The third level involving to use real files and apply filters to validate and se
 
 ## WorkKillTest
 
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when WORLD kill PLAYER.
+> The purpose of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when WORLD kill PLAYER.
 
 * Need to check counts using PLAYER filters;
 * Need to check if PLAYERS are listed in alphabetical order;
 
 ![Screenshot (52)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/aa454be0-515e-4451-b864-239080e6db88)
 
-## CreatureViewTest 
+## PlayerKillTest
 
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when CREATURES are affected.
+> The purpose of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when PLAYER kill PLAYER.
 
-* Need to check totals and counts using several filters;
-* Need to check if creatures are listed in alphabetical order;
+* Need to check counts using KILL filters;
+* Need to check counts using DEAD filters;
+* Need to check if PLAYERS are listed in alphabetical order;
 
-and different scenarios:
+![Screenshot (53)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/3670f544-a714-4f4e-9639-e4effec80b56)
 
-* Need to works in CreatureHealedPower logs;
-* Need to works in CreatureLostPower logs;
+## CauseDeathTest (EXTRA)
 
-![Screenshot (44)](https://user-images.githubusercontent.com/56951490/237010056-bca1a57e-f89a-4d28-9ec2-aef4637ea3a7.png)
+> The purpose of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when PLAYER dead by specific cause.
 
-## LootedViewTest 
-
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when LOOT items happen.
-
-* Need to check totals and counts using several filters;
-* Need to check if items are listed in alphabetical order;
-* Need to check if items are listed using plural names;
-* Need to check if items are add 1 when not informed;
-* Need to check if items are ignored when informed NOTHING;
+* Need to check counts using CAUSE filters;
+* Need to check if CAUSES are listed in alphabetical order;
+* Need to check if CAUSES are listed in ranking order; (EXTRA)
 
 and different scenarios:
 
-* Need to works in PlayerLootedByCreature logs;
+* Need to works in WorldKill logs;
+* Need to works in PlayerKill logs;
 
-![Screenshot (45)](https://user-images.githubusercontent.com/56951490/237016549-9f68dabb-b731-4c65-9803-8f0e44fdd3a8.png)
+![image](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/4c72b4cf-c959-408b-ba91-e0b7de756f9b)
 
-## SpotlightViewTest (Extra)
+## SessionOneViewTest 
 
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when CREATURES selected by SPOTLIGHT are affected.
+> The purpose of these test cases is to use a single session of an available real file and validate that the system knows how to manage these variations when PLAYERS kill and die.
 
-* Need to show only creatures match with wildcard informed;
-* Need to check if items are listed in alphabetical order;
-* Need to check totals for each creature listed;
+* Need to check counts using several filters;
+* Need to check if PLAYERS are listed in alphabetical order;
+* Need to check if PLAYERS are listed by RANKING of Kills Score;
+* Need to check if CAUSES of DEATH are listed by RANKING of count;
 
-reading different scenarios:
+![Screenshot (55)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/87ed6413-18af-481f-bbf1-b55ebdb66a9e)
 
-* Need to works in CreatureHealedPower logs;
-* Need to works in CreatureLostPower logs;
-* Need to works in PlayerLostPowerByCreature logs;
+## SessionFullViewTest 
 
-![Screenshot (46)](https://user-images.githubusercontent.com/56951490/237024301-688b8467-1236-4a6a-84bc-ce85512322e9.png)
+> The purpose of these test cases is to use a FULL real file and validate that the system knows how to manage these variations when PLAYERS kill and die.
+
+* Need to check counts using several filters;
+* Need to check if PLAYERS are listed in alphabetical order;
+* Need to check if PLAYERS are listed by RANKING of Kills Score;
+* Need to check if CAUSES of DEATH are listed by RANKING of count;
+
+and different scenarios:
+
+* Need to works in different sessions;
+
+![Screenshot (57)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/d318d7d3-cd67-4df4-a45b-155221c2f392)
+
