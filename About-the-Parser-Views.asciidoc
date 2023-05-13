@@ -1,11 +1,9 @@
-## View Resume Game
+## View Session
 
                 Game: #14
          Total Kills: 122
              Players: Assasinu Credi, Chessus, Dono da Bola, Isgalamido, Mal, Oootsimo, Zeh
-
-## View Score Kills
-
+------------------------------------------------------------------------------------------
       Score by Kills: 
          -Isgalamido:  22 points
            -Oootsimo:   9 points
@@ -14,33 +12,36 @@
                 -Zeh:   5 points
        -Dono da Bola:   2 points
                 -Mal:  -2 points
-
-## View Causes of Death (EXTRA)
+------------------------------------------------------------------------------------------
      Causes of Death: 
        -TRIGGER_HURT:  31 deaths
       -ROCKET_SPLASH:  24 deaths
              -ROCKET:  23 deaths
             -RAILGUN:  20 deaths
-         -BFG_SPLASH:  10 deaths
-                -BFG:   5 deaths
-            -FALLING:   5 deaths
-         -MACHINEGUN:   4 deaths
-
-============================================================
-## View Creature Spotlight
-============================================================
-            Creature Spotlight: cyclop*, dragon*            
-------------------------------------------------------------
-  Creature Name     DamagePlayer    LostPower  HealedPower
-  cyclops                   101        2,080            0
-  cyclops smith              29          435            0
-  dragon                  2,427       21,821          171
-  dragon hatchling            0          760            0
-  dragon lord             1,770        4,034          234
-------------------------------------------------------------
 
 
-------------------------------------------------------------
-                     [Extra Feature]
-     This view was created to add a new extra feature.
-------------------------------------------------------------
+## View Session with Details
+
+                Game: #14
+         Total Kills: 122 [  36 byWorld |  86 byPlayer ]
+             Players: Assasinu Credi, Chessus, Dono da Bola, Isgalamido, Mal, Oootsimo, Zeh
+------------------------------------------------------------------------------------------
+      Score by Kills: 
+         -Isgalamido:  22 points |  25 kills [ deads:   3 byWorld |   9 byPlayer ]
+           -Oootsimo:   9 points |  12 kills [ deads:   3 byWorld |   8 byPlayer ]
+     -Assasinu Credi:   7 points |  12 kills [ deads:   5 byWorld |  14 byPlayer ]
+            -Chessus:   7 points |  10 kills [ deads:   3 byWorld |  11 byPlayer ]
+                -Zeh:   5 points |  12 kills [ deads:   7 byWorld |  14 byPlayer ]
+       -Dono da Bola:   2 points |   9 kills [ deads:   7 byWorld |  18 byPlayer ]
+                -Mal:  -2 points |   6 kills [ deads:   8 byWorld |  12 byPlayer ]
+------------------------------------------------------------------------------------------
+     Causes of Death: 
+       -TRIGGER_HURT:  31 deaths [ byWorld    ]
+      -ROCKET_SPLASH:  24 deaths [ byPlayer   ]
+             -ROCKET:  23 deaths [ byPlayer   ]
+            -RAILGUN:  20 deaths [ byPlayer   ]
+         -BFG_SPLASH:  10 deaths [ byPlayer   ]
+                -BFG:   5 deaths [ byPlayer   ]
+            -FALLING:   5 deaths [ byWorld    ]
+         -MACHINEGUN:   4 deaths [ byPlayer   ]
+==========================================================================================
