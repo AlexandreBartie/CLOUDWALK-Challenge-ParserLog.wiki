@@ -48,7 +48,7 @@ and different scenarios:
 * Need to works in WorldKill logs;
 * Need to works in PlayerKill logs;
 
-![image](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/4c72b4cf-c959-408b-ba91-e0b7de756f9b)
+![Screenshot (54)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/e6e0d795-62cd-445c-810b-c974f6255966)
 
 ## SessionOneViewTest 
 
