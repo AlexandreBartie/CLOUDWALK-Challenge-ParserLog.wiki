@@ -1,6 +1,6 @@
 > It is possible to define which group of data will be shown or not and the level of detail you want.
 
-> Learn how to change display settings!
+> https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Settings#setting-show-or-hide-views[Learn how to change display settings!]
 
 ## View Session
 
