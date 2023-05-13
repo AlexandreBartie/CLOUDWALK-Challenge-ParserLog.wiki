@@ -4,7 +4,7 @@
 
 ## View Session
 
-                Game: #14
+               Match: #14
          Total Kills: 122
              Players: Assasinu Credi, Chessus, Dono da Bola, Isgalamido, Mal, Oootsimo, Zeh
 ------------------------------------------------------------------------------------------
@@ -26,7 +26,7 @@
 
 ## View Session with Details
 
-                Game: #14
+               Match: #14
          Total Kills: 122 [  36 byWorld |  86 byPlayer ]
              Players: Assasinu Credi, Chessus, Dono da Bola, Isgalamido, Mal, Oootsimo, Zeh
 ------------------------------------------------------------------------------------------
