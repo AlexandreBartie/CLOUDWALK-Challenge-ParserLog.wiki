@@ -1,4 +1,4 @@
-# Setting fileName and spotlights
+# Setting fileName
 
 > It is possible to define which file log will be opened and have its data extracted and organized.
 
