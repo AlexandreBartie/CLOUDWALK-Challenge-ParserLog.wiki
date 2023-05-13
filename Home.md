@@ -12,17 +12,17 @@ This is project was created to solve a CLOUDWALK technical test.
 
 > This project was fully implemented using [OOP](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design) approaches and clean code.
 
-> The [Unit Test](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
+> The [Unit Test](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing) was created applying the Xunit library.
 
 # Project Information
 
-[About Alexandre Bartie](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
+[About Alexandre Bartie](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Alexandre-Bartie)
 
-[About Project Design](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Project-Design)
+[About Project Design](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Project-Design)
 
-[About Extra Challenge](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge)
+[About Extra Challenge](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Extra-Challenge)
 
-[About Unit Testing](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Unit-Testing)
+[About Unit Testing](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Unit-Testing)
 
-[About Parser Views](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-the-Parser-Views)
+[About Parser Views](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Views)
 
