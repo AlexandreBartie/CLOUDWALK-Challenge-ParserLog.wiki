@@ -12,7 +12,7 @@ The project has several folders where classes were grouped by affinity.
 > Responsible for defining the identity of each log and extracting the correct data parameters.
 
 ## Parser.Data.Panel:
-> Responsible for defining the [views](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Views) panel, getting and formatting data, and reusing information from views..
+> Responsible for defining the [views](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Views) panel, getting and formatting data, and reusing information from MATCH views.
 
 ## Parser.Data.View:
 > Responsible for organizing [views](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-the-Parser-Views) and grouping data by log types.
