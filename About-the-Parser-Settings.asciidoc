@@ -52,5 +52,5 @@
         parser.show.ViewDetails = true;
         parser.show.ResumeGame = true;
         parser.show.RankingKills = true;
-        parser.show.RankingCauses = true; // https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Extra-Challenge[Extra Challenge]
+        parser.show.RankingCauses = true; // Extra Challenge
     }
