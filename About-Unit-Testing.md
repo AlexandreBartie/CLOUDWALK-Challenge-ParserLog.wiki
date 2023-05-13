@@ -14,32 +14,16 @@ The third level involving to use real files and apply filters to validate and se
 * Need to identity "WorldKill" items log;
 * Need to identity "PlayerKill" items log;
 
-![Screenshot (34)](https://user-images.githubusercontent.com/56951490/236970565-b9720c0a-6f1d-490f-8402-ba705002f4d7.png)
+![Screenshot (51)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/9e220eba-e38e-4f1c-9f28-5dd8cfdedb72)
 
-## GroupDataTest 
+## WorkKillTest
 
-> The objective of these test cases is to verify that the system knows how to correctly extract the parameters and sum the values in groups.
+> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when WORLD kill PLAYER.
 
-* Need to check plural and singular nouns;
-* Need to put 1 qty when not informed;
-* Need to ignore "Nothing" when informed;
+* Need to check counts using PLAYER filters;
+* Need to check if PLAYERS are listed in alphabetical order;
 
-![Screenshot (35)](https://user-images.githubusercontent.com/56951490/236980160-544625e1-9669-4480-83b1-f6bf9f1a5802.png)
-
-## PlayerViewTest 
-
-> The objective of these test cases is create fake files that simulate different scenarios of the same kind of log and validate if the system knows to manager this variations when PLAYERS are affected.
-
-* Need to check totals and counts using several filters;
-
-and different scenarios:
-
-* Need to works in PlayerGainedExperience logs;
-* Need to works in PlayerHealedPower logs;
-* Need to works in PlayerLostPowerByUnknown logs;
-* Need to works in PlayerLostPowerByCreature logs;
-
-![Screenshot (42)](https://user-images.githubusercontent.com/56951490/237007400-60a3745e-9b99-4ba4-adfa-9a466d580ade.png)
+![Screenshot (52)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/aa454be0-515e-4451-b864-239080e6db88)
 
 ## CreatureViewTest 
 
