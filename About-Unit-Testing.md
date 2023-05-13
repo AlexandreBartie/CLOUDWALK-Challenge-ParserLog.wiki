@@ -1,22 +1,18 @@
-This project has 5 unitTesting classes created to validate different levels of ParserLog functionality. I was applied the Xunit library.
+This project has unit Testing classes created to validate different levels of ParserLog functionality. I was applied the Xunit library.
 
 The first test level was created to test log pattern recognition and grouping different data.
 
 The second test level envolving to read fake files and verify it is code grouping correctly data in a unique kind of log.
 
-The third level envolving to use real files and apply filters to validate and separeted in different groups of data.
+The third level involving to use real files and apply filters to validate and separated in different groups of data.
 
-## RecordLogTest 
+## LogRecordTest 
 
 > The purpose of these test cases is to verify that the code correctly identifies the type of record and extracts parameters from the data.
 
-* Need to identity "PlayerHealedPower" log;
-* Need to identity "PlayerLostPowerByUnknown" log;
-* Need to identity "PlayerLostPowerByCreature" log;
-* Need to identity "PlayerGainedExperience" log;
-* Need to identity "PlayerLootedByCreature" log;
-* Need to identity "CreatureLostPower" log;
-* Need to identity "CreatureHealedPower" log; ([Extra Feature](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge))
+* Need to identity "InitGame" items log;
+* Need to identity "WorldKill" items log;
+* Need to identity "PlayerKill" items log;
 
 ![Screenshot (34)](https://user-images.githubusercontent.com/56951490/236970565-b9720c0a-6f1d-490f-8402-ba705002f4d7.png)
 
