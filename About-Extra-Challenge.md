@@ -11,7 +11,7 @@ These two features have been implemented but affected the different way of the o
 
 In the Player View was added a row that shows exactly the damage by unknown origins in the same moment where shows the total damage and total damage by creatures.
 
-![Screenshot (40)](https://user-images.githubusercontent.com/56951490/236994962-19447dd4-a1a3-4b92-913f-bee4850c5ad7.png)
+![Screenshot (59) - Copy](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/88a0eed9-6740-4bce-a60c-fded189d2e89)
 
 ## Total health of Black Knight creature
 
@@ -23,7 +23,7 @@ It's not a good idea to think that if the creature damages a player by 100 point
 
 > _So the best approach is to get the basic information and not get ahead in calculating the creature's health._
 
-![Screenshot (41)](https://user-images.githubusercontent.com/56951490/237000838-5998b0fe-7b2c-4cb2-b622-6e3a32feaec0.png)
+![Screenshot (59)](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/assets/56951490/952119f1-ebbf-4b5d-b8a5-0ad27bb4bbb0)
 
 ### How setting Black Knight in Spotlight
 
