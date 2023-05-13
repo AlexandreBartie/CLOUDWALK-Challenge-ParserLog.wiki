@@ -8,7 +8,7 @@
 
 _* `Create a script that prints a report (grouped information) for each match and a player ranking`_
 
-**[Plus Feature](https://github.com/AlexandreBartie/BLEU-Challenge-ParserLog/wiki/About-Extra-Challenge)**
+**[Extra Feature](https://github.com/AlexandreBartie/CLOUDWALK-Challenge-ParserLog/wiki/About-Extra-Challenge)**
 
 _* `Generate a report of deaths grouped by death cause for each match.`_
 
