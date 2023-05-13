@@ -2,7 +2,15 @@
 
 This is project was created to solve a CLOUDWALK technical test.
 
-> The objective is to read the file, organize the information and format the data output according to the specifications of this challenge.
+> The propose is to read the file, organize the information and format the data output according to the specifications of this challenge.
+
+Main Target
+
+* `Create a script that prints a report (grouped information) for each match and a player ranking`
+
+Plus Feature
+
+* `Generate a report of deaths grouped by death cause for each match.`
 
 # Tecnologies and Tools involved
 
