@@ -6,28 +6,26 @@
 
 * _In production mode, the default folder is the executable path._
 
-## public class ParserSettingsData
-
-    private string _fileFolder = "";
-
-    public void SetFileFolder(string path)
+    public class ParserSettingsData 
     {
-        _fileFolder = path;
-    }
-
-    public string GetFileFolder()
-    {
-        if (_fileFolder == "")
+        private string _fileFolder = "";
+        public void SetFileFolder(string path) 
         {
-        #if DEBUG
-                    _fileFolder = "C:/DEVOPS/CHALLENGE/CLOUDWALK/Challenge-ParserLog/file/";
-        #else
-                    _fileFolder = AppDomain.CurrentDomain.BaseDirectory;
-        #endif
+            _fileFolder = path;
         }
-        return _fileFolder;
+        public string GetFileFolder() 
+        {
+            if (_fileFolder == "")
+            {
+            #if DEBUG
+                        _fileFolder = "C:/DEVOPS/CHALLENGE/CLOUDWALK/Challenge-ParserLog/file/";
+            #else
+                        _fileFolder = AppDomain.CurrentDomain.BaseDirectory;
+            #endif
+            }
+            return _fileFolder;
+        }
     }
-
 
 # Setting fileName
 
