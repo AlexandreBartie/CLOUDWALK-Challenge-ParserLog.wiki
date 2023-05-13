@@ -27,7 +27,7 @@
         }
     }
 
-# Setting fileName
+# Setting FileName
 
 > It is possible to define which log FILE NAME will be opened and have its data extracted and organized.
 
@@ -43,7 +43,7 @@
             Environment.Exit(-1);
     }
 
-# Setting show or hide views 
+# Setting Show or Hide views 
 
 > It is possible to define which views will be shown in the data output:
 
