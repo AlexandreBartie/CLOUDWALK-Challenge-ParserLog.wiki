@@ -3,7 +3,9 @@
 This challenge previews extra features as described below.
 
 * `Generate a report of deaths grouped by death cause for each match.`
-* `What is the total damage taken by unknown origins?`
+* `List score player in order of is the total damage taken by unknown origins?`
+
+PLAYERS are listed in alphabetical order
 
 These two features have been implemented but affected the different way of the output views. 
 
